@@ -1,4 +1,4 @@
-# Omniva Modulio opencart 2.0 sistemai diegimo ir naudojimosi instrukcijos.
+# Omniva Modulio opencart 2.0 sistemai diegimo instrukcijos.
 
 Modulis skirtas opencart sistemai pridėti omniva kurjerio ir paštomatų siuntimo galimybes elektroninėje parduotuvėje.
 
