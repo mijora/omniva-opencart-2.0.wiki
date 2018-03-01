@@ -10,6 +10,7 @@ Modulis diegiamas naudojant vqmod https://github.com/vqmod/vqmod/wiki failų red
 * ftp, ar susieta programinė įranga, leidžianti pasiekti serverį ir jame esančius parduotuvės failus (FileZilla,WinSCP ar kitos.) 
 * OmnivaLT  įskiepis (zip formatu) 
 * Opencart administratoriaus teises (įdiegti, redaguoti puslapio prieinamumą ir taip toliau)
+* Crontask nuoroda, periodiškai autnaujinti paštomatų sąrašą myshop.lt/index.php?route=module/omnivalt
 
 ### Diegimo instrukcijos
 **Svarbu!!! Neperašinėkite serveryje esančiu failų neįsitikinus, jog tai nepažeis sistemos.**
