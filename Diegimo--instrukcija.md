@@ -10,7 +10,6 @@ Modulis diegiamas naudojant vqmod https://github.com/vqmod/vqmod/wiki failų red
 * ftp, ar susieta programinė įranga, leidžianti pasiekti serverį ir jame esančius parduotuvės failus (FileZilla,WinSCP ar kitos.) 
 * OmnivaLT  įskiepis (zip formatu) 
 * Opencart administratoriaus teises (įdiegti, redaguoti puslapio prieinamumą ir taip toliau)
-* Crontask nuoroda, periodiškai autnaujinti paštomatų sąrašą myshop.lt/index.php?route=module/omnivalt (jog veiktų, paštomatai turi bent kartą būti įkelti per modulio nustatymus)
 
 ### Diegimo instrukcijos
 **Svarbu!!! Neperašinėkite serveryje esančiu failų neįsitikinus, jog tai nepažeis sistemos.**
@@ -25,5 +24,6 @@ Modulis diegiamas naudojant vqmod https://github.com/vqmod/vqmod/wiki failų red
 * Svarbu!!! Padarykite bandomąjį užsakymą įsitikinti, kad viskas tinkamai veikia. 
 * Jei, kur atsiranda klaidų susijusių su vqmod ar pan, patikrinkite, ar vqmod sukonfiguruotas tinkamai. Pašalinkite vqmod/cache aplanke esančius failus, perkraukite puslapį. 
 * Jei modulis įdiegtas kartu su vqmod, jis turi cache aplanke ir jos kraunamos. Kad klausytumėte xml failų pasikeitimų, išsiųskite xml aplanką vėliausiai, arba redaguokite bet kuri xml kataloge esantį xml faila pridedant space/enter ir išsaugokite.Tai informuoja vqmod, jog failai pasikeite ir cache bus automatiskai perkrauti su naujiausiais parduotuvės duomenimis.
-        
+* Crontask nuoroda, periodiškai autnaujinti paštomatų sąrašą myshop.lt/index.php?route=module/omnivalt (jog veiktų, paštomatai turi bent kartą būti įkelti per modulio nustatymus)
+
 **Iškilus klausimams rašykite elektroniniu paštu su jūsų svarstoma problema.**
