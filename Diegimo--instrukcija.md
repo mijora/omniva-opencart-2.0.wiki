@@ -27,3 +27,10 @@ Modulis diegiamas naudojant vqmod https://github.com/vqmod/vqmod/wiki failų red
 * Crontask nuoroda, periodiškai autnaujinti paštomatų sąrašą myshop.lt/index.php?route=module/omnivalt (jog veiktų, paštomatai turi bent kartą būti įkelti per modulio nustatymus)
 
 **Iškilus klausimams rašykite elektroniniu paštu su jūsų svarstoma problema.**
+
+***
+
+[Išbandykite](http://opencart20.omniva.mijora.lt/admin/)
+
+> omniva<br>
+> omniva2018
