@@ -30,7 +30,7 @@ Modulis diegiamas naudojant vqmod https://github.com/vqmod/vqmod/wiki failų red
 
 ***
 
-[Išbandykite](http://opencart20.omniva.mijora.lt/admin/)
+http://opencart20.omniva.mijora.lt/admin/
 
 > omniva<br>
 > omniva2018
